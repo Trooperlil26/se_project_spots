@@ -1,3 +1,9 @@
+import {
+  enableValidation,
+  settings,
+  resetFormValidation,
+} from "./validation.js";
+
 const initialCards = [
   {
     name: "Golden Gate Bridge",
@@ -34,11 +40,11 @@ const editProfileModal = document.querySelector("#edit-profile-modal");
 const editProfileCloseBtn = editProfileModal.querySelector(".modal__close-btn");
 const editProfileForm = editProfileModal.querySelector(".modal__form");
 const editProfileNameInput = editProfileModal.querySelector(
-  "#profile-name-input"
+  "#profile-name-input",
 );
 
 const editProfileDescriptionInput = editProfileModal.querySelector(
-  "#profile-description-input"
+  "#profile-description-input",
 );
 
 const addProfileBtn = document.querySelector(".profile__add-btn");
@@ -48,7 +54,7 @@ const addProfileSubmitButton =
   addProfileModal.querySelector(".modal__submit-btn");
 const addProfileForm = addProfileModal.querySelector(".modal__form");
 const addProfileCardCaptionInput = addProfileModal.querySelector(
-  "#card-caption-input"
+  "#card-caption-input",
 );
 const addProfileCardImageInput =
   addProfileModal.querySelector("#card-image-input");
@@ -173,3 +179,5 @@ initialCards.forEach(function (item) {
   const cardElement = getCardElement(item);
   cardsList.append(cardElement);
 });
+
+enableValidation(settings);
