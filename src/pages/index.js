@@ -1,8 +1,9 @@
+import "./index.css";
 import {
   enableValidation,
   settings,
   resetFormValidation,
-} from "./validation.js";
+} from "../script/validation.js";
 
 const initialCards = [
   {
