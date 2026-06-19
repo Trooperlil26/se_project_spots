@@ -11,6 +11,7 @@ const presets = [
       // Babel uses polyfills from the core-js library
       useBuiltIns: "entry",
       corejs: "^3",
+      modules: "commonjs",
     },
   ],
 ];
