@@ -5,6 +5,8 @@ import {
   settings,
   resetFormValidation,
 } from "../script/validation.js";
+import logoSrc from "../images/logo.svg";
+import avatarLogoSrc from "../images/avatar.jpg";
 
 const initialCards = [
   {
@@ -181,5 +183,10 @@ initialCards.forEach(function (item) {
   const cardElement = getCardElement(item);
   cardsList.append(cardElement);
 });
+
+const imageAvatar = document.querySelector(".profile__avatar");
+imageAvatar.src = avatarLogoSrc;
+const imageLogo = document.querySelector(".header__logo");
+imageLogo.src = logoSrc;
 
 enableValidation(settings);
